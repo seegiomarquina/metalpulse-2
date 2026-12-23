@@ -1,8 +1,8 @@
-# MetalPulse AI
+# MetalPulse 
 
 ### Global Metal Price Intelligence & Five-Year Growth Cycle Research
 
-**Day 41–42 | Daily Data Science & DSA Challenge**
+
 
 ## Overview
 
@@ -50,4 +50,6 @@ Independent validation and formal publication are pending.
 
 **Aditya Dhage**
 
-B.Sc. Data Science |
+B.Sc. Data Science 
+
+Unleash The Unlimit
